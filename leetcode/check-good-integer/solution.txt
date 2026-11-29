@@ -1,0 +1,9 @@
+class Solution:
+    def checkGoodInteger(self, n: int) -> bool:
+        a = b = 0
+        while n > 0:
+            x = n % 10
+            n //= 10
+            a += x * x
+            b += x
+        return a - b >= 50
