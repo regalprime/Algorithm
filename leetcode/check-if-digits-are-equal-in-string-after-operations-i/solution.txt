@@ -1,0 +1,10 @@
+class Solution:
+    def hasSameDigits(self, s: str) -> bool:
+        n = list(s)
+        while len(n) > 2:
+            x = []
+            for i in range(len(n) - 1):
+                a = (int(n[i]) + int(n[i+1])) % 10
+                x.append(a)
+            n = x    
+        return n[0] == n[1]
