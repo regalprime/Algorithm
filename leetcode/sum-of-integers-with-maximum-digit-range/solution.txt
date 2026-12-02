@@ -1,0 +1,13 @@
+class Solution:
+    def maxDigitRange(self, nums: list[int]) -> int:
+        a = []
+        for i in nums:
+            x = int(max(str(i))) - int(min(str(i)))
+            a.append(x)
+        m = max(a)
+        s = 0
+        for i in nums:
+            x = int(max(str(i))) - int(min(str(i)))
+            if x == m:
+                s += i
+        return s
