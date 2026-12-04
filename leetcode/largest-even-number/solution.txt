@@ -1,0 +1,8 @@
+class Solution:
+    def largestEven(self, s: str) -> str:
+        x = list(s)
+        while x:
+            if int(x[-1]) % 2 == 0:
+                return ''.join(x)
+            x.pop()
+        return ''
