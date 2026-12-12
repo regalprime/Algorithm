@@ -1,0 +1,6 @@
+class Solution:
+    def earliestTime(self, tasks: List[List[int]]) -> int:
+        m = tasks[0][0] + tasks[0][1]
+        for i in range(1, len(tasks)):
+            m = min(m, tasks[i][0] + tasks[i][1])
+        return m
