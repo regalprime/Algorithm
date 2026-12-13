@@ -1,0 +1,13 @@
+class Solution:
+    def minimumIndex(self, capacity: list[int], itemSize: int) -> int:
+        ans = -1
+        x = itemSize
+        for i in range (len(capacity)):
+            if capacity[i] >= itemSize:
+                if ans == -1:
+                    ans = i
+                    x = capacity[i]
+                elif capacity[i] < x:
+                    ans = i
+                    x = capacity[i]
+        return ans
