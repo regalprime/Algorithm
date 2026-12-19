@@ -1,0 +1,5 @@
+class Solution:
+    def gcdOfOddEvenSums(self, n: int) -> int:
+        x = n + n * (n-1)
+        y = n * 2 + n * (n-1) 
+        return gcd(x, y)
