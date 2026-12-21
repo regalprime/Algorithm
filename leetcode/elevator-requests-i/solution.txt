@@ -1,0 +1,8 @@
+class Solution:
+    def elevatorRequests(self, n: int, requests: list[int]) -> int:
+        x = 0
+        ans = 0
+        for i in requests:
+            ans += abs(i -x)
+            x = i
+        return ans
