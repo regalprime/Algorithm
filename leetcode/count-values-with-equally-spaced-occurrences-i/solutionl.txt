@@ -1,0 +1,10 @@
+class Solution:
+    def countSpecialIntegers(self, nums: list[int]) -> int:
+        x = Counter(nums)
+        ans = 0
+        for i in x:
+            if x[i] == 3:
+                a = [j for j, v in enumerate(nums) if v == i]
+                if a[1] - a[0] == a[2] - a[1]:
+                    ans += 1
+        return ans
