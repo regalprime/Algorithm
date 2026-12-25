@@ -1,0 +1,10 @@
+class Solution:
+    def nearestDrone(self, drones: list[list[int]], target: list[int]) -> int:
+        ans = -1
+        x = 99999
+        for i in range(len(drones)):
+            m = abs(drones[i][0] - target[0]) + abs(drones[i][1] - target[1])
+            if m <= drones[i][2] and m < x:
+                x = m
+                ans = i
+        return ans
