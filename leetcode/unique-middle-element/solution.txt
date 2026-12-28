@@ -1,0 +1,4 @@
+class Solution:
+    def isMiddleElementUnique(self, nums: list[int]) -> bool:
+        x = Counter(nums)
+        return True if x[nums[len(nums)//2]] == 1 else False
