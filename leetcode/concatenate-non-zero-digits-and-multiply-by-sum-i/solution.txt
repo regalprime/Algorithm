@@ -1,0 +1,6 @@
+class Solution:
+    def sumAndMultiply(self, n: int) -> int:
+        x = str(n).replace('0', '')
+        x = '0' if len(x) == 0 else x
+        s = 0 if x == '0' else sum(int(i) for i in x)
+        return int(x) * s
